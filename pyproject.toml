@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-lab"
+version = "0.1.0"
+description = "Hermes — Reproducible Market Replay & Execution Lab"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "typer>=0.9",
+  "rich",
+  "pyyaml",
+  "prometheus-client; extra == 'metrics'",
+]
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+hermes = "hermeslab.cli:app"
+

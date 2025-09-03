@@ -1,0 +1,8 @@
+# Backtest config
+latency_ms: 10
+fee_bps: 1.0        # 1 bps fee per traded notional
+slippage_bps: 2.0   # additional slippage for taker fills
+signal: "mean_revert"  # or "trend_imbalance"
+lookback: 50
+threshold: 0.7
+horizon: 20

@@ -1,0 +1,4 @@
+# Dataset manifest (fingerprinted automatically)
+name: synthetic_poisson
+schema: ts,venue,side,price,size,type
+tz: UTC

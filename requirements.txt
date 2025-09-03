@@ -1,0 +1,8 @@
+numpy
+pandas
+pyarrow
+typer>=0.9
+rich
+pyyaml
+prometheus-client
+pytest
