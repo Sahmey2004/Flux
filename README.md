@@ -1,4 +1,4 @@
-# Hermes — Reproducible Market Replay & Execution Lab
+# Flux— Reproducible Market Replay & Execution Lab
 
 A research lab for **replayable**, **execution-aware** strategy experiments on (synthetic or public) limit order book data.
 
@@ -11,15 +11,8 @@ A research lab for **replayable**, **execution-aware** strategy experiments on (
 - Optional C++ acceleration via pybind11 (stub provided)
 
 ## Tech Stack
-Python 3.11 • NumPy • Pandas • PyArrow/Parquet • Typer (CLI) • pytest • Prometheus (optional) • Docker (optional) • C++17 (pybind11, optional)
+Python • NumPy • Pandas • PyArrow • pytest • Docker • C++17
 
-## Quickstart
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -e .
-python -m hermeslab.cli synth --minutes 10 --out data/synth.csv
-python -m hermeslab.cli backtest --dataset data/synth.csv --config configs/run.yml --report reports/sample_report.md
-```
 
 ## Structure
 ```
